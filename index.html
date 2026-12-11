@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Schweiker | Cybersecurity</title>
+<meta name="description" content="Luke Schweiker: cybersecurity student at Chestnut Hill College. Projects, experience and resume.">
+<meta property="og:title" content="Luke Schweiker | Cybersecurity">
+<meta property="og:description" content="Cybersecurity student who ships working software. Seeking a cybersecurity internship.">
+<style>
+  :root {
+    --bg: #0d1117; --panel: #151b24; --line: #263040; --text: #e6edf3;
+    --muted: #9aa7b4; --accent: #4fd1a5; --accent-dim: #1f3b33;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  .mono { font-family: ui-monospace, "SF Mono", Consolas, monospace; }
+  .prompt { color: var(--accent); font-size: 14px; margin: 0 0 10px; }
+  h1 { font-size: 38px; line-height: 1.1; margin: 0 0 8px; letter-spacing: -0.5px; }
+  .tagline { color: var(--muted); margin: 0 0 22px; font-size: 17px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 46px; padding: 0 18px; border-radius: 8px;
+    border: 1px solid var(--line); color: var(--text); text-decoration: none;
+    font-weight: 600; font-size: 15px; background: var(--panel);
+  }
+  .btn.primary { background: var(--accent); color: #06231a; border-color: var(--accent); }
+  .btn:active { transform: translateY(1px); }
+  .status {
+    display: inline-block; margin-top: 14px; padding: 4px 10px; border-radius: 999px;
+    background: var(--accent-dim); color: var(--accent); font-size: 13px;
+  }
+  section { margin-top: 40px; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px;
+    color: var(--muted); margin: 0 0 14px; font-weight: 600;
+  }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; margin-bottom: 12px;
+  }
+  .card h3 { margin: 0; font-size: 17px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+  .card p { margin: 0; }
+  .card ul { margin: 6px 0 0; padding-left: 18px; }
+  .card li { margin-bottom: 4px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag {
+    font-size: 12px; padding: 3px 8px; border-radius: 6px;
+    border: 1px solid var(--line); color: var(--muted);
+  }
+  .skills dt { font-weight: 600; margin-top: 10px; }
+  .skills dd { margin: 2px 0 0; color: var(--muted); }
+  a.inline { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <p class="prompt mono">$ whoami</p>
+  <h1>Luke Schweiker</h1>
+  <p class="tagline">Cybersecurity student at Chestnut Hill College who ships working software, from a production business site and CRM to role-based database apps. College pitcher.</p>
+
+  <div class="actions">
+    <a class="btn primary" href="Luke_Schweiker_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+    <a class="btn" href="mailto:lukeschweiker24@gmail.com">Email me</a>
+    <a class="btn" href="https://github.com/lschweik" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <span class="status mono">Seeking: cybersecurity internship</span>
+
+  <section>
+    <h2>Education</h2>
+    <div class="card">
+      <h3>B.S. Cyber Security, Chestnut Hill College</h3>
+      <p class="meta">Expected May 2027 · GPA 3.50 · Interdisciplinary Honors · Baseball scholarship</p>
+      <ul>
+        <li>CompTIA Security+ in progress (expected January 2027)</li>
+        <li>Coursework: Applied Cryptography, Security &amp; Defense, Database Security, Network Forensics &amp; Packet Analysis, Linux OS in Security, IPv6 Networking &amp; Security</li>
+        <li>Research: literature review on ML defenses against AI-generated phishing in higher education</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Marketing &amp; Web Development Intern</h3>
+      <p class="meta">Alexander Properties · Summer 2026</p>
+      <ul>
+        <li>Built and launched <a class="inline" href="https://envisionknb.com" target="_blank" rel="noopener">envisionknb.com</a> on React/TypeScript with a Supabase backend</li>
+        <li>Built a lead-tracking CRM: Postgres triggers and edge functions syncing inquiries to Google Sheets, Gmail and Calendar</li>
+        <li>Reviewed the backend for security gaps (row-level security, rate limiting, an open-relay endpoint) and fixed a silent email-delivery failure</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>IT Support Specialist</h3>
+      <p class="meta">Self-employed · June 2024 to present</p>
+      <p>Client device troubleshooting, malware removal, phishing response and preventive security setup.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>CHC-CAT Conference Administration App</h3>
+      <p class="meta">Lead developer · Fall 2026</p>
+      <p>Four-role conference app with session login, salted and peppered password hashing, role-based route authorization and parameterized queries.</p>
+      <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MySQL</span><span class="tag">RBAC</span></div>
+    </div>
+    <div class="card">
+      <h3>PitchLab</h3>
+      <p class="meta">In development</p>
+      <p>Pose-estimation app that measures pitching mechanics from phone video, grades them against Driveline OpenBiomechanics percentiles (411 trials), and builds Pitch Smart workload plans. 23 unit tests plus a regression suite.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">MediaPipe</span><span class="tag">Streamlit</span></div>
+    </div>
+    <div class="card">
+      <h3>Semester Planner</h3>
+      <p>Canvas API sync with pagination, DST-safe due dates and change detection, feeding a constraint-based study scheduler and calendar app.</p>
+      <div class="tags"><span class="tag">Node.js</span><span class="tag">REST APIs</span></div>
+    </div>
+    <div class="card">
+      <h3>Fantasy Football Analytics</h3>
+      <p>Value-over-replacement models, an offline draft board, and a trade evaluator that scores each deal against both teams' optimal lineups.</p>
+      <div class="tags"><span class="tag">Python</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="card">
+      <dl class="skills" style="margin:0">
+        <dt>Security</dt>
+        <dd>Role-based access control, password hashing, row-level security, parameterized queries, Wireshark, Linux, malware remediation</dd>
+        <dt>Languages</dt>
+        <dd>Python, JavaScript/TypeScript, SQL (MySQL, PostgreSQL), Google Apps Script, shell</dd>
+        <dt>Platforms</dt>
+        <dd>Node.js/Express, React, Supabase, REST APIs, Git, OpenCV, MediaPipe, Streamlit</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="mono">Met me at BSides Philly? Send me an email and say hi.</footer>
+</main>
+</body>
+</html>
