@@ -6,7 +6,7 @@
 <title>Luke Schweiker | Cybersecurity</title>
 <meta name="description" content="Luke Schweiker: cybersecurity student at Chestnut Hill College. Projects, experience and resume.">
 <meta property="og:title" content="Luke Schweiker | Cybersecurity">
-<meta property="og:description" content="Cybersecurity student who ships working software. Seeking a cybersecurity internship.">
+<meta property="og:description" content="Cybersecurity student at Chestnut Hill College. Seeking a cybersecurity internship.">
 <style>
   :root {
     --bg: #0d1117; --panel: #151b24; --line: #263040; --text: #e6edf3;
@@ -65,11 +65,12 @@
 <main>
   <p class="prompt mono">$ whoami</p>
   <h1>Luke Schweiker</h1>
-  <p class="tagline">Cybersecurity student at Chestnut Hill College who ships working software, from a production business site and CRM to role-based database apps. College pitcher.</p>
+  <p class="tagline">Cybersecurity student at Chestnut Hill College with hands-on experience reviewing security controls, supporting incident response, remediating malware and mitigating phishing. Interested in security monitoring and vulnerability management.</p>
 
   <div class="actions">
     <a class="btn primary" href="Luke_Schweiker_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
     <a class="btn" href="mailto:lukeschweiker24@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/luke-schweiker-a107133a7" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn" href="https://github.com/lschweik" target="_blank" rel="noopener">GitHub</a>
   </div>
   <span class="status mono">Seeking: cybersecurity internship</span>
@@ -77,12 +78,11 @@
   <section>
     <h2>Education</h2>
     <div class="card">
-      <h3>B.S. Cyber Security, Chestnut Hill College</h3>
-      <p class="meta">Expected May 2027 · GPA 3.50 · Interdisciplinary Honors · Baseball scholarship</p>
+      <h3>B.S. Cybersecurity, Chestnut Hill College</h3>
+      <p class="meta">Philadelphia, PA · Expected May 2027 · GPA 3.50 · Interdisciplinary Honors · Baseball scholarship</p>
       <ul>
         <li>CompTIA Security+ in progress (expected January 2027)</li>
-        <li>Coursework: Applied Cryptography, Security &amp; Defense, Database Security, Network Forensics &amp; Packet Analysis, Linux OS in Security, IPv6 Networking &amp; Security</li>
-        <li>Research: literature review on ML defenses against AI-generated phishing in higher education</li>
+        <li>Coursework: Network Forensics &amp; Packet Analysis, Database Security, Applied Cryptography, Linux OS in Security, IPv6 Networking &amp; Security</li>
       </ul>
     </div>
   </section>
@@ -91,43 +91,52 @@
     <h2>Experience</h2>
     <div class="card">
       <h3>Marketing &amp; Web Development Intern</h3>
-      <p class="meta">Alexander Properties · Summer 2026</p>
+      <p class="meta">Alexander Properties · Richboro, PA · Summer 2026</p>
       <ul>
-        <li>Built and launched <a class="inline" href="https://envisionknb.com" target="_blank" rel="noopener">envisionknb.com</a> on React/TypeScript with a Supabase backend</li>
-        <li>Built a lead-tracking CRM: Postgres triggers and edge functions syncing inquiries to Google Sheets, Gmail and Calendar</li>
-        <li>Reviewed the backend for security gaps (row-level security, rate limiting, an open-relay endpoint) and fixed a silent email-delivery failure</li>
+        <li>Reviewed backend security controls, including row-level security and rate limiting, to assess access control and security risks</li>
+        <li>Identified a potentially exposed email-relay endpoint and corrected DNS records to resolve an email-delivery issue</li>
+        <li>Redesigned and built <a class="inline" href="https://envisionknb.com" target="_blank" rel="noopener">envisionknb.com</a> with React, TypeScript and Supabase; optimized about 480 project photos, cutting cloud storage by 3.8 GB</li>
+        <li>Built a lead-tracking CRM with PostgreSQL triggers and Supabase Edge Functions, integrated with Google Sheets, Gmail and Calendar</li>
       </ul>
     </div>
     <div class="card">
-      <h3>IT Support Specialist</h3>
+      <h3>Independent IT Support Specialist</h3>
       <p class="meta">Self-employed · June 2024 to present</p>
-      <p>Client device troubleshooting, malware removal, phishing response and preventive security setup.</p>
+      <ul>
+        <li>Supported incident response and recovery through device troubleshooting and malware remediation for about 10 end users</li>
+        <li>Helped users identify and filter spam and phishing, and configured preventive security measures</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Baseball Instructor</h3>
+      <p class="meta">Royals Athletic Club · Cinnaminson, NJ · August 2025 to present</p>
+      <p>Coach youth athletes on technique and fundamentals, build age-appropriate training programs and give individual feedback.</p>
+    </div>
+    <div class="card">
+      <h3>Server, Front of House, Closing Manager</h3>
+      <p class="meta">Bacco Centro · Richboro, PA · October 2020 to January 2026</p>
+      <p>Trained servers, ran point-of-sale payments and supervised daily operations.</p>
     </div>
   </section>
 
   <section>
     <h2>Projects</h2>
     <div class="card">
-      <h3>CHC-CAT Conference Administration App</h3>
-      <p class="meta">Lead developer · Fall 2026</p>
-      <p>Four-role conference app with session login, salted and peppered password hashing, role-based route authorization and parameterized queries.</p>
-      <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MySQL</span><span class="tag">RBAC</span></div>
+      <h3>Spear-Phishing Mitigation Tool</h3>
+      <p class="meta">In development</p>
+      <p>A tool to mitigate social engineering and spear-phishing threats at Chestnut Hill College, built on a literature review of AI-generated phishing threats and machine-learning defenses (15+ sources).</p>
+      <div class="tags"><span class="tag">Phishing</span><span class="tag">Machine learning</span><span class="tag">Research</span></div>
     </div>
     <div class="card">
-      <h3>PitchLab</h3>
-      <p class="meta">In development</p>
-      <p>Pose-estimation app that measures pitching mechanics from phone video, grades them against Driveline OpenBiomechanics percentiles (411 trials), and builds Pitch Smart workload plans. 23 unit tests plus a regression suite.</p>
-      <div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">MediaPipe</span><span class="tag">Streamlit</span></div>
+      <h3>CHC-CAT Conference Administration App</h3>
+      <p class="meta">Fall 2026</p>
+      <p>Four-role application with session-based authentication, role-based access control, salted and peppered password hashing and parameterized SQL queries. Containerized with Docker, with CI/CD in GitHub.</p>
+      <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MySQL</span><span class="tag">Docker</span><span class="tag">RBAC</span></div>
     </div>
     <div class="card">
       <h3>Semester Planner</h3>
-      <p>Canvas API sync with pagination, DST-safe due dates and change detection, feeding a constraint-based study scheduler and calendar app.</p>
+      <p>Constraint-based personal planner with Canvas API integration, pagination, due-date handling and change detection.</p>
       <div class="tags"><span class="tag">Node.js</span><span class="tag">REST APIs</span></div>
-    </div>
-    <div class="card">
-      <h3>Fantasy Football Analytics</h3>
-      <p>Value-over-replacement models, an offline draft board, and a trade evaluator that scores each deal against both teams' optimal lineups.</p>
-      <div class="tags"><span class="tag">Python</span></div>
     </div>
   </section>
 
@@ -135,12 +144,18 @@
     <h2>Skills</h2>
     <div class="card">
       <dl class="skills" style="margin:0">
-        <dt>Security</dt>
-        <dd>Role-based access control, password hashing, row-level security, parameterized queries, Wireshark, Linux, malware remediation</dd>
-        <dt>Languages</dt>
-        <dd>Python, JavaScript/TypeScript, SQL (MySQL, PostgreSQL), Google Apps Script, shell</dd>
-        <dt>Platforms</dt>
-        <dd>Node.js/Express, React, Supabase, REST APIs, Git, OpenCV, MediaPipe, Streamlit</dd>
+        <dt>Security tools</dt>
+        <dd>Wireshark, Nessus, Nmap, Burp Suite</dd>
+        <dt>Security &amp; networking</dt>
+        <dd>Incident response support, malware remediation, phishing mitigation, network forensics, packet analysis, DNS, IPv6, RBAC, RLS, password hashing, parameterized queries</dd>
+        <dt>Operating systems</dt>
+        <dd>Windows, macOS, Linux, Kali Linux</dd>
+        <dt>Programming</dt>
+        <dd>Python, JavaScript/TypeScript, SQL (MySQL, PostgreSQL), PowerShell, Google Apps Script, shell</dd>
+        <dt>Development</dt>
+        <dd>Node.js/Express, React, Supabase, REST APIs, Docker, Git, CI/CD</dd>
+        <dt>Leadership</dt>
+        <dd>Recommended for and attended an APPLE Training Institute leadership conference</dd>
       </dl>
     </div>
   </section>
